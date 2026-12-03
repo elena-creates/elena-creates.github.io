@@ -388,7 +388,7 @@ html[lang="ru"] #infographics .h3{font-size:clamp(24px,3.5vw,66px);font-size:min
 /* V12: sequential icon entrance, without altering bob or hover transforms. */
 .marquee__track{position:relative;width:max-content}
 .marquee__track > *{flex-shrink:0}
-.contact .spark--big{position:relative;top:24px;margin-bottom:8px}
+.contact .spark--big{position:relative;top:0px;margin-bottom:8px}
 .js .emo{transition:opacity .85s var(--ease) var(--enter-delay,.55s),filter .95s var(--ease) var(--enter-delay,.55s)}
 .e-case{--enter-delay:.48s}
 .e-pic{--enter-delay:.72s}
