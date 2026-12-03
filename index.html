@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elena D · Graphic Designer · Portfolio</title>
+<meta name="description" content="Портфолио графического дизайнера Елены: айдентика, логотипы, презентации, лендинги, рекламные баннеры и инфографика для маркетплейсов.">
+<meta name="theme-color" content="#07070c">
+<meta property="og:title" content="Elena D · Graphic Designer · Portfolio">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/rb-logo.webp">
+<link rel="icon" href="assets/favicon.webp" type="image/webp">
+<link rel="apple-touch-icon" href="assets/favicon.webp">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css?v=17">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- SVG sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><filter id="button-goo" x="-25%" y="-65%" width="150%" height="230%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur"/><feColorMatrix in="blur" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 21 -7"/></filter></defs>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 0c.6 6.6 4.8 11.4 12 12-7.2.6-11.4 5.4-12 12-.6-6.6-4.8-11.4-12-12C7.2 11.4 11.4 6.6 12 0z" fill="currentColor"/></symbol>
+  <symbol id="arrow-r" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="tg" viewBox="0 0 24 24"><path d="M21.5 3.6 2.9 10.8c-.9.4-.9 1.1-.2 1.3l4.7 1.5 1.8 5.5c.2.6.4.8.8.8.4 0 .6-.2.9-.5l2.2-2.1 4.6 3.4c.8.5 1.5.2 1.7-.8l3-14.3c.3-1.2-.4-1.7-1.3-1.3zM8.6 13.2l9.7-6.1c.5-.3.9-.1.6.2l-8.2 7.4-.3 3.4z" fill="currentColor"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></symbol>
+  <symbol id="in" viewBox="0 0 24 24"><path d="M4.3 8.5h3.3V20H4.3zM6 3a1.900 1.900 0 1 1 0 3.800A1.900 1.900 0 0 1 6 3zM9.700 8.500h3.100v1.600c.5-.9 1.600-1.900 3.400-1.900 3.500 0 4.100 2.300 4.100 5.300V20h-3.300v-5.700c0-1.400 0-3.100-1.900-3.100s-2.200 1.500-2.200 3V20H9.700z" fill="currentColor"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.500 2.200v.2L12 12.800l7.500-5.400v-.2zM4 9.900V17h16V9.900l-8 5.700z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- Preloader -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__inner">
+    <span class="preloader__name">ELENA D</span>
+    <span class="preloader__count"><b id="plCount">0</b>%</span>
+  </div>
+  <div class="preloader__bar"><i id="plBar"></i></div>
+</div>
+
+<!-- Cursor -->
+<div class="cursor" id="cursor"><span id="cursorLabel"></span></div>
+<div class="progress"><i id="progress"></i></div>
+
+<!-- Header -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo" aria-label="Elena D">Elena D</a>
+  <nav class="nav__links" aria-label="Main">
+    <a href="#works" data-i18n="nav.works">Работы</a>
+    <a href="#services" data-i18n="nav.services">Услуги</a>
+    <a href="#experience" data-i18n="nav.exp">Опыт</a>
+  </nav>
+  <div class="nav__right">
+    <div class="lang" role="group" aria-label="Language">
+      <i class="lang__thumb"></i>
+      <button type="button" data-lang="ru" class="is-on">RU</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+    <a href="#contact" class="btn btn--blob btn--dark btn--sm nav__cta"><span class="blob-fill" aria-hidden="true"><span class="blob-fill__goo"><span class="blob-fill__drop"></span><span class="blob-fill__drop"></span><span class="blob-fill__drop"></span><span class="blob-fill__drop"></span></span></span><span data-i18n="nav.cta">Обсудить проект</span><svg><use href="#arrow-r"/></svg></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="menu" id="menu">
+  <a href="#about" data-i18n="nav.about">Обо мне</a>
+  <a href="#works" data-i18n="nav.works">Работы</a>
+  <a href="#services" data-i18n="nav.services">Услуги</a>
+  <a href="#experience" data-i18n="nav.exp">Опыт</a>
+  <a href="#contact" data-i18n="nav.contact">Контакты</a>
+</div>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero__bg" aria-hidden="true"></div>
+
+  <div class="hero__content">
+    <div class="badge"><i></i><span data-i18n="hero.badge">Открыта к проектам</span></div>
+
+    <div class="hero__stage">
+      <h1 class="hero__title" aria-label="Graphic Designer">
+        <span class="line"><span class="split">GRAPHIC</span></span>
+        <span class="line"><span class="split">DESIGNER</span></span>
+      </h1>
+      <div class="emo e-case" data-parallax="-0.06"><span class="emo__in"><span class="emo__spring"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="ps-base" x2=".8" y2="1"><stop stop-color="#252933"/><stop offset=".48" stop-color="#111b2c"/><stop offset="1" stop-color="#080e19"/></linearGradient><radialGradient id="ps-light"><stop stop-color="#008cff" stop-opacity=".32"/><stop offset="1" stop-color="#008cff" stop-opacity="0"/></radialGradient><filter id="ps-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter><linearGradient id="ps-ink" x2="0" y2="1"><stop stop-color="#27b6ff"/><stop offset="1" stop-color="#008ff0"/></linearGradient></defs><rect x="3" y="3" width="114" height="114" rx="29" fill="url(#ps-base)" stroke="#9baac0" stroke-opacity=".16"/><rect x="5" y="5" width="110" height="110" rx="27" fill="url(#ps-light)"/><g font-family="Arial,sans-serif" font-size="66" font-weight="700" text-anchor="middle"><text x="60" y="82" fill="#009dff" opacity=".55" filter="url(#ps-glow)">Ps</text><text x="60" y="82" fill="url(#ps-ink)">Ps</text></g></svg></span></span></div>
+      <div class="emo e-pic" data-parallax="-0.1"><span class="emo__in"><span class="emo__spring"><img src="assets/hero-landscape-v3.webp" alt="" aria-hidden="true"></span></span></div>
+      <div class="emo e-hand" data-parallax="-0.08"><span class="emo__in"><span class="emo__spring"><img src="assets/hero-hand-v3.webp" alt="" aria-hidden="true"></span></span></div>
+      <div class="emo e-fig" data-parallax="-0.05"><span class="emo__in"><span class="emo__spring"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="fg-base" x2=".8" y2="1"><stop stop-color="#292731"/><stop offset="1" stop-color="#10191c"/></linearGradient><filter id="fg-glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5"/></filter><g id="fg-mark"><rect x="-24" y="-36" width="48" height="24" rx="12" fill="#ff6050"/><path d="M0-36H12a12 12 0 0 1 0 24H0Z" fill="#ff776a"/><path d="M0-12H-12a12 12 0 0 0 0 24H0Z" fill="#a259ff"/><circle cx="12" cy="0" r="12" fill="#16c8f5"/><path d="M0 12H-12a12 12 0 1 0 12 12Z" fill="#08d98b"/></g></defs><rect x="3" y="3" width="114" height="114" rx="29" fill="url(#fg-base)" stroke="#c2b6b8" stroke-opacity=".12"/><g transform="translate(60 60)"><use href="#fg-mark" filter="url(#fg-glow)" opacity=".65"/><use href="#fg-mark"/></g></svg></span></span></div>
+    </div>
+
+    <p class="hero__tag" data-i18n="hero.tag">визуал, который работает</p>
+    <p class="hero__lead" data-i18n-html="hero.lead">Помогаю бизнесу решать задачи<br>и выделяться среди конкурентов.</p>
+    <div class="hero__actions">
+      <a href="#works" class="btn btn--blob"><span class="blob-fill" aria-hidden="true"><span class="blob-fill__goo"><span class="blob-fill__drop"></span><span class="blob-fill__drop"></span><span class="blob-fill__drop"></span><span class="blob-fill__drop"></span></span></span><span data-i18n="hero.btn1">Смотреть работы</span></a>
+      <a href="#about" class="btn btn--blob btn--dark"><span class="blob-fill" aria-hidden="true"><span class="blob-fill__goo"><span class="blob-fill__drop"></span><span class="blob-fill__drop"></span><span class="blob-fill__drop"></span><span class="blob-fill__drop"></span></span></span><span data-i18n="hero.btn2">Обо мне</span><svg><use href="#arrow-r"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<section class="strip" aria-label="Services">
+  <div class="marquee" data-speed="0.6">
+    <div class="marquee__track">
+      <span data-i18n="mq.1">Айдентика и брендинг</span><svg class="spark"><use href="#star"/></svg>
+      <span data-i18n="mq.2">Разработка логотипов</span><svg class="spark"><use href="#star"/></svg>
+      <span data-i18n="mq.3">Оформление презентаций</span><svg class="spark"><use href="#star"/></svg>
+      <span data-i18n="mq.4">Дизайн баннеров для рекламы</span><svg class="spark"><use href="#star"/></svg>
+      <span data-i18n="mq.5">Лендинги</span><svg class="spark"><use href="#star"/></svg>
+      <span data-i18n="mq.6">Инфографика для маркетплейсов</span><svg class="spark"><use href="#star"/></svg>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about section" id="about">
+  <div class="wrap about__grid">
+    <div class="about__photo reveal">
+      <i class="about__block" data-parallax="0.05"></i>
+      <img width="526" height="568" src="assets/me.webp" alt="Elena D" loading="lazy">
+      <div class="about__tag"><svg class="spark"><use href="#star"/></svg><span>Elena D · 2026</span></div>
+    </div>
+    <div class="about__text">
+      <div class="eyebrow reveal"><svg class="spark"><use href="#star"/></svg><span data-i18n="about.eyebrow">Обо мне</span></div>
+      <h2 class="h2 reveal" data-i18n-html="about.title">Я Елена — графический дизайнер</h2>
+      <p class="reveal" data-i18n="about.p2">В основе моей работы — открытое общение, глубокое погружение в проект и внимание к деталям. Сочетая классические принципы дизайна с современными технологиями и инструментами на базе ИИ, я создаю визуальные решения, которые выглядят актуально, работают на цели бизнеса и легко адаптируются под разные форматы.</p>
+      <p class="reveal" data-i18n="about.p3">Буду рада подключиться к вашему проекту — от разработки визуального образа бренда до отдельных рекламных и digital-материалов.</p>
+      <div class="stats reveal">
+        <div><b data-count="7" data-suffix="+">0</b><span data-i18n="about.s1">лет опыта</span></div>
+        <div><b data-count="6">0</b><span data-i18n="about.s2">направлений работы</span></div>
+        <div><b data-count="60" data-suffix="+">0</b><span data-i18n="about.s3">реализованных проектов</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORKS -->
+<section class="works" id="works">
+
+  <div class="wrap works__head">
+    <div class="eyebrow reveal"><svg class="spark"><use href="#star"/></svg><span data-i18n="works.eyebrow">Избранные работы</span></div>
+    <h2 class="h2 h2--xl reveal" data-i18n-html="works.title">Дизайн, который<br>работает на бизнес</h2>
+  </div>
+
+  <!-- Case: REBOUND -->
+  <article class="sheet case" id="rebound">
+    <div class="wrap">
+      <div class="case__grid">
+        <div class="case__info">
+          <span class="num reveal">01</span>
+          <h3 class="h3 reveal" data-i18n-html="rb.title">Фирменный<br>стиль бренда</h3>
+          <div class="case__copy reveal">
+            <p><b>REBOUND</b><br><span data-i18n="rb.sub">Айдентика для спортивного клуба.</span></p>
+            <p><b data-i18n="rb.t1">Задача</b><br><span data-i18n="rb.d1">Создать динамичный и узнаваемый визуальный стиль, отражающий энергию спорта и движения.</span></p>
+            <p><b data-i18n="rb.t2">Концепция</b><br><span data-i18n="rb.d2">В основе айдентики — динамика, скорость и развитие. Выразительная графика и композиция формируют современный и энергичный характер бренда.</span></p>
+            <p><b data-i18n="rb.t3">Решение</b><br><span data-i18n="rb.d3">Динамика передаётся через контрастную типографику, ритмичные композиции и графику движения. Все элементы объединены в гибкую систему для digital- и рекламных носителей.</span></p>
+          </div>
+        </div>
+        <div class="bento">
+          <figure class="b-logo zoom reveal"><img width="794" height="276" src="assets/rb-logo.webp" alt="REBOUND logo" loading="lazy"></figure>
+          <figure class="b-man zoom reveal"><img width="384" height="476" src="assets/rb-man.webp" alt="" loading="lazy"></figure>
+          <figure class="b-court zoom reveal"><img width="384" height="582" src="assets/rb-court.webp" alt="" loading="lazy"></figure>
+          <figure class="b-cards zoom reveal"><img width="382" height="306" src="assets/rb-cards.webp" alt="" loading="lazy"></figure>
+          <figure class="b-phone zoom reveal"><img width="382" height="248" src="assets/rb-phone.webp" alt="" loading="lazy"></figure>
+          <figure class="b-web zoom reveal"><img width="384" height="384" src="assets/rb-web.webp" alt="" loading="lazy"></figure>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Logofolio -->
+  <article class="logofolio section" id="logofolio">
+    <div class="wrap">
+      <div class="case__top">
+        <span class="num reveal">02</span>
+        <h3 class="h3 reveal">Logofolio</h3>
+        <p class="reveal" data-i18n="logo.lead">Разработка логотипов для брендов разных ниш.</p>
+      </div>
+      <div class="logos">
+        <figure class="reveal"><img width="287" height="115" src="assets/lg1.webp" alt="" loading="lazy"></figure>
+        <figure class="reveal"><img width="305" height="113" src="assets/lg2.webp" alt="" loading="lazy"></figure>
+        <figure class="reveal"><img width="299" height="113" src="assets/lg3.webp" alt="" loading="lazy"></figure>
+        <figure class="reveal"><img width="316" height="102" src="assets/lg4.webp" alt="" loading="lazy"></figure>
+        <figure class="reveal"><img width="319" height="121" src="assets/lg5.webp" alt="" loading="lazy"></figure>
+        <figure class="reveal"><img width="593" height="140" src="assets/targo-shop.svg" alt="Targo Shop" loading="lazy"></figure>
+        <figure class="reveal"><img width="315" height="72" src="assets/lg7.webp" alt="" loading="lazy"></figure>
+        <figure class="reveal"><img width="349" height="74" src="assets/lg8.webp" alt="" loading="lazy"></figure>
+        <figure class="reveal"><img width="328" height="68" src="assets/lg9.webp" alt="" loading="lazy"></figure>
+      </div>
+    </div>
+  </article>
+
+  <!-- Presentations: horizontal pinned scroll -->
+  <article class="sheet pres" id="presentations">
+    <div class="pres__pin">
+      <div class="pres__sticky">
+        <div class="wrap pres__head">
+          <div>
+            <span class="num">03</span>
+            <h3 class="h3" data-i18n-html="pr.title">Дизайн<br>презентаций</h3>
+          </div>
+          <div class="cols2">
+            <p><b data-i18n="pr.t1">Питч-деки для инвесторов:</b> <span data-i18n="pr.d1">убедительные презентации для привлечения финансирования.</span></p>
+            <p><b data-i18n="pr.t2">Для внутренних задач:</b> <span data-i18n="pr.d2">понятные материалы для собраний, стратегических сессий и обучения сотрудников.</span></p>
+            <p><b data-i18n="pr.t3">Для продаж и маркетинга:</b> <span data-i18n="pr.d3">слайды для клиентов, которые подчёркивают выгоды продукта.</span></p>
+            <p><b data-i18n="pr.t4">Для мероприятий:</b> <span data-i18n="pr.d4">яркие презентации для выступлений, продуктов и дискуссий.</span></p>
+          </div>
+        </div>
+        <div class="pres__viewport">
+          <div class="pres__track" id="presTrack">
+            <figure class="zoom"><img width="494" height="348" src="assets/pr1.webp" alt="" loading="lazy"></figure>
+            <figure class="zoom"><img width="524" height="348" src="assets/pr2.webp" alt="" loading="lazy"></figure>
+            <figure class="zoom"><img width="494" height="348" src="assets/pr3.webp" alt="" loading="lazy"></figure>
+            <figure class="zoom"><img width="544" height="360" src="assets/pr4.webp" alt="" loading="lazy"></figure>
+            <figure class="zoom"><img width="542" height="360" src="assets/pr5.webp" alt="" loading="lazy"></figure>
+            <figure class="zoom"><img width="540" height="360" src="assets/pr6.webp" alt="" loading="lazy"></figure>
+            <figure class="zoom"><img width="534" height="370" src="assets/pr7.webp" alt="" loading="lazy"></figure>
+            <figure class="zoom"><img width="560" height="370" src="assets/pr8.webp" alt="" loading="lazy"></figure>
+            <figure class="zoom"><img width="532" height="370" src="assets/pr9.webp" alt="" loading="lazy"></figure>
+            <figure class="zoom"><img width="538" height="410" src="assets/pr10.webp" alt="" loading="lazy"></figure>
+            <figure class="zoom"><img width="540" height="410" src="assets/pr11.webp" alt="" loading="lazy"></figure>
+            <figure class="zoom"><img width="538" height="410" src="assets/pr12.webp" alt="" loading="lazy"></figure>
+          </div>
+        </div>
+        <div class="pres__bar wrap"><i id="presBar"></i><span id="presNum">01 / 12</span></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Landings -->
+  <article class="land section" id="landings">
+    <div class="wrap">
+      <div class="head2">
+        <div>
+          <span class="num reveal">04</span>
+          <h3 class="h3 reveal" data-i18n-html="ld.title">Дизайн<br>лендингов</h3>
+        </div>
+        <div class="cols2 reveal">
+          <p><b data-i18n="ld.t1">Макеты с высокой конверсией:</b> <span data-i18n="ld.d1">чистая визуальная иерархия и продуманные призывы к действию (CTA), которые ведут пользователя от входа на сайт до целевого действия без отвлекающих факторов.</span></p>
+          <p><b data-i18n="ld.t2">Смелая визуальная идентичность:</b> <span data-i18n="ld.d2">выразительная типографика, цветовые палитры и композиция, отражающие характер бренда и делающие страницу мгновенно запоминающейся.</span></p>
+        </div>
+      </div>
+      <div class="browsers">
+        <div class="browser reveal">
+          <div class="browser__bar"><i></i><i></i><i></i><span>car-insurance.com</span></div>
+          <div class="browser__view zoom" data-scrollimg><img width="822" height="1582" src="assets/land1.webp" alt="" loading="lazy"></div>
+        </div>
+        <div class="browser reveal">
+          <div class="browser__bar"><i></i><i></i><i></i><span>golden-creations.com</span></div>
+          <div class="browser__view zoom" data-scrollimg><img width="822" height="1582" src="assets/land2.webp" alt="" loading="lazy"></div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Marketing -->
+  <article class="sheet mkt" id="marketing">
+    <div class="wrap">
+      <div class="head2">
+        <div>
+          <span class="num reveal">05</span>
+          <h3 class="h3 reveal" data-i18n-html="mk.title">Дизайн для маркетинга<br>и рекламы</h3>
+        </div>
+        <div class="cols2 reveal">
+          <p><b data-i18n="mk.t1">Рекламные баннеры:</b> <span data-i18n="mk.d1">создание статичных баннеров для digital-кампаний.</span></p>
+          <p><b data-i18n="mk.t2">Полиграфия:</b> <span data-i18n="mk.d2">разработка макетов для печати (флаеры, брошюры, каталоги).</span></p>
+          <p><b data-i18n="mk.t3">Графика для соцсетей:</b> <span data-i18n="mk.d3">дизайн постов, сторис, обложек и шапок профиля.</span></p>
+          <p><b data-i18n="mk.t4">Email-маркетинг:</b> <span data-i18n="mk.d4">оформление шаблонов писем и промо-блоков.</span></p>
+        </div>
+      </div>
+      <div class="masonry">
+        <div class="col">
+          <figure class="zoom reveal"><img width="614" height="1092" src="assets/mk-pizza.webp" alt="" loading="lazy"></figure>
+          <figure class="zoom reveal"><img width="614" height="864" src="assets/mk-juice.webp" alt="" loading="lazy"></figure>
+          <figure class="zoom reveal"><img width="614" height="718" src="assets/mk-mimi.webp" alt="" loading="lazy"></figure>
+        </div>
+        <div class="col col--wide">
+          <div class="row2">
+            <figure class="zoom reveal"><img width="534" height="534" src="assets/mk-pandora.webp" alt="" loading="lazy"></figure>
+            <figure class="zoom reveal"><img width="536" height="534" src="assets/mk-bf.webp" alt="" loading="lazy"></figure>
+          </div>
+          <figure class="zoom reveal"><img width="1000" height="125" src="assets/mk-b1.webp" alt="" loading="lazy"></figure>
+          <figure class="zoom reveal"><img width="1000" height="248" src="assets/mk-b2.webp" alt="" loading="lazy"></figure>
+          <figure class="zoom reveal"><img width="1000" height="248" src="assets/mk-b3.webp" alt="" loading="lazy"></figure>
+          <figure class="zoom reveal"><img width="1000" height="248" src="assets/mk-b4.webp" alt="" loading="lazy"></figure>
+          <figure class="zoom reveal"><img width="1000" height="469" src="assets/mk-b5.webp" alt="" loading="lazy"></figure>
+          <figure class="zoom reveal"><img width="1000" height="250" src="assets/mk-b6.webp" alt="" loading="lazy"></figure>
+          <figure class="zoom reveal"><img width="1000" height="252" src="assets/mk-b7.webp" alt="" loading="lazy"></figure>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Infographics -->
+  <article class="info section" id="infographics">
+    <div class="wrap">
+      <div class="head2">
+        <div>
+          <span class="num reveal">06</span>
+          <h3 class="h3 reveal" data-i18n-html="ig.title">Инфографика<br>для маркетплейсов</h3>
+        </div>
+        <div class="cols2 reveal">
+          <p><b data-i18n="ig.t1">Дизайн карточки товара «под ключ»:</b> <span data-i18n="ig.d1">разработка полного пакета изображений с учётом требований каждой торговой площадки (размеры, форматы, содержание).</span></p>
+          <p><b data-i18n="ig.t2">Rich-контент:</b> <span data-i18n="ig.d2">создание структурированных блоков с описаниями, схемами и преимуществами товара.</span></p>
+        </div>
+      </div>
+      <div class="posters">
+        <figure class="zoom reveal"><img width="400" height="526" src="assets/ig1.webp" alt="" loading="lazy"></figure>
+        <figure class="zoom reveal"><img width="400" height="526" src="assets/ig2.webp" alt="" loading="lazy"></figure>
+        <figure class="zoom reveal"><img width="400" height="526" src="assets/ig3.webp" alt="" loading="lazy"></figure>
+        <figure class="zoom reveal"><img width="394" height="526" src="assets/ig4.webp" alt="" loading="lazy"></figure>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- SERVICES: stacked sticky cards -->
+<section class="services section" id="services">
+  <div class="wrap">
+    <div class="eyebrow reveal"><svg class="spark"><use href="#star"/></svg><span data-i18n="sv.eyebrow">Услуги</span></div>
+    <h2 class="h2 h2--xl reveal" data-i18n-html="sv.title">От идеи<br>до готового макета</h2>
+    <p class="lead reveal" data-i18n="sv.lead">Шесть направлений, в которых я помогаю брендам выглядеть цельно и продавать лучше.</p>
+  </div>
+  <div class="wrap stack" id="stack">
+    <article class="scard">
+      <div class="scard__in">
+        <div class="scard__txt"><span class="scard__n">01</span><h3 data-i18n="sv.1t">Айдентика и брендинг</h3><p data-i18n="sv.1d">Фирменный стиль, который отражает характер бренда: логотип, типографика, палитра, графические элементы и гибкая система для digital- и рекламных носителей.</p></div>
+        <div class="scard__img"><img width="532" height="372" src="assets/camodale.webp" alt="Camodale" loading="lazy"></div>
+      </div>
+    </article>
+    <article class="scard">
+      <div class="scard__in">
+        <div class="scard__txt"><span class="scard__n">02</span><h3 data-i18n="sv.2t">Разработка логотипов</h3><p data-i18n="sv.2d">Узнаваемые знаки и логотипы для брендов разных ниш — от бьюти и ритейла до tech и e-commerce.</p></div>
+        <div class="scard__img scard__img--logo scard__img--logogrid"><img src="assets/lg2.webp" alt="Beauty Couture" loading="lazy"><img src="assets/lg4.webp" alt="Megaherb" loading="lazy"><img src="assets/lg5.webp" alt="Tri Store" loading="lazy"><img src="assets/lg8.webp" alt="Emporium" loading="lazy"><img src="assets/lg3.webp" alt="Bags Boutiques" loading="lazy"><img src="assets/lg7.webp" alt="Wildgear" loading="lazy"></div>
+      </div>
+    </article>
+    <article class="scard">
+      <div class="scard__in">
+        <div class="scard__txt"><span class="scard__n">03</span><h3 data-i18n="sv.3t">Оформление презентаций</h3><p data-i18n="sv.3d">Питч-деки, слайды для продаж, внутренние материалы и презентации для мероприятий — чистая структура и сильный визуал.</p></div>
+        <div class="scard__img"><img width="542" height="360" src="assets/pr5.webp" alt="" loading="lazy"></div>
+      </div>
+    </article>
+    <article class="scard">
+      <div class="scard__in">
+        <div class="scard__txt"><span class="scard__n">04</span><h3 data-i18n="sv.4t">Дизайн баннеров для рекламы</h3><p data-i18n="sv.4d">Статичные баннеры для digital-кампаний, графика для соцсетей, полиграфия и email-шаблоны.</p></div>
+        <div class="scard__img"><img width="1000" height="469" src="assets/mk-b5.webp" alt="" loading="lazy"></div>
+      </div>
+    </article>
+    <article class="scard">
+      <div class="scard__in">
+        <div class="scard__txt"><span class="scard__n">05</span><h3 data-i18n="sv.5t">Дизайн лендингов</h3><p data-i18n="sv.5d">Макеты с высокой конверсией: продуманная иерархия, понятные CTA и яркая визуальная идентичность.</p></div>
+        <div class="scard__img scard__img--top"><img width="822" height="1582" src="assets/land1.webp" alt="" loading="lazy"></div>
+      </div>
+    </article>
+    <article class="scard">
+      <div class="scard__in">
+        <div class="scard__txt"><span class="scard__n">06</span><h3 data-i18n="sv.6t">Инфографика для маркетплейсов</h3><p data-i18n="sv.6d">Карточка товара «под ключ» и rich-контент с учётом требований каждой площадки.</p></div>
+        <div class="scard__img scard__img--top"><img width="400" height="526" src="assets/ig3.webp" alt="" loading="lazy"></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- SKILLS + EXPERIENCE -->
+<section class="sheet skills" id="experience">
+  <div class="wrap skills__grid">
+    <div class="skills__left">
+      <div class="block reveal">
+        <h3 class="h3 h3--s"><span data-i18n="sk.tech">Технические навыки</span><svg class="spark"><use href="#star"/></svg></h3>
+        <div class="tools">
+          <img width="92" height="92" src="assets/tool1.webp" alt="Photoshop" loading="lazy">
+          <img width="92" height="92" src="assets/tool2.webp" alt="Illustrator" loading="lazy">
+          <img width="92" height="92" src="assets/tool3.webp" alt="InDesign" loading="lazy">
+          <img width="92" height="92" src="assets/tool4.webp" alt="Figma" loading="lazy">
+          <img width="92" height="92" src="assets/tool5.webp" alt="ChatGPT" loading="lazy">
+          <img width="92" height="92" src="assets/tool6.webp" alt="Midjourney" loading="lazy">
+          <img width="92" height="92" src="assets/tool7.webp" alt="Firefly" loading="lazy">
+          <img width="92" height="92" src="assets/tool8.webp" alt="Gemini" loading="lazy">
+        </div>
+      </div>
+      <div class="block reveal">
+        <h3 class="h3 h3--s"><span data-i18n="sk.lang">Языки</span><svg class="spark"><use href="#star"/></svg></h3>
+        <ul class="langs">
+          <li><b data-i18n="sk.ru">Русский</b><span data-i18n="sk.ruL">Носитель языка</span></li>
+          <li><b data-i18n="sk.en">Английский</b><span>B2 (Upper-Intermediate)</span></li>
+        </ul>
+      </div>
+      <div class="block reveal">
+        <h3 class="h3 h3--s"><span data-i18n="sk.soft">Гибкие навыки</span><svg class="spark"><use href="#star"/></svg></h3>
+        <div class="chips">
+          <span data-i18n="sk.s1">Умею слушать и слышать</span>
+          <span data-i18n="sk.s2">Конструктивно принимаю критику</span>
+          <span data-i18n="sk.s3">Легко нахожу общий язык с командой</span>
+          <span data-i18n="sk.s4">Ориентирована на результат</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="skills__right">
+      <h3 class="h3 h3--s reveal"><span data-i18n="exp.title">Опыт работы</span><svg class="spark"><use href="#star"/></svg></h3>
+      <div class="timeline">
+        <article class="job reveal">
+          <div class="job__meta"><b data-i18n="exp.role">Дизайнер</b><span>2018–2024</span></div>
+          <div class="job__body"><h4>4Partners <i>|</i> <span data-i18n="exp.1c">Международный дропшиппинг-сервис</span></h4><p data-i18n="exp.1d">Разрабатывала маркетинговые материалы, локализованные рекламные макеты и визуал для сайтов в поддержку партнёрств с международными e-commerce брендами.</p></div>
+        </article>
+        <article class="job reveal">
+          <div class="job__meta"><b data-i18n="exp.role">Дизайнер</b><span>2024–2025</span></div>
+          <div class="job__body"><h4>RapidWeb <i>|</i> <span data-i18n="exp.2c">Агентство интернет-маркетинга полного цикла</span></h4><p data-i18n="exp.2d">Создавала эффективные рекламные креативы, визуал для лендингов и комплексный брендинг для клиентов в мультиканальных digital-кампаниях.</p></div>
+        </article>
+        <article class="job reveal">
+          <div class="job__meta"><b data-i18n="exp.role">Дизайнер</b><span>2025</span></div>
+          <div class="job__body"><h4 data-i18n="exp.3c">Дизайн-фриланс</h4><p data-i18n="exp.3d">Создаю визуальные решения для брендов и независимых проектов: айдентика, логотипы, презентации, рекламные и digital-материалы. Работаю с проектами разного масштаба — от отдельных задач до комплексных решений.</p></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact section" id="contact">
+  <div class="wrap center">
+    <svg class="spark spark--big reveal"><use href="#star"/></svg>
+    <h2 class="h2 h2--xxl reveal" data-i18n-html="ct.title">Спасибо<br>за внимание!</h2>
+    <p class="lead reveal" data-i18n="ct.lead">Свяжитесь со мной удобным для вас способом</p>
+  </div>
+  <div class="wrap">
+    <div class="contact__card reveal">
+      <i class="grain"></i>
+      <div class="qrs">
+        <figure><img width="280" height="280" src="assets/qr1.svg" alt="Viber QR" loading="lazy"><figcaption>Viber</figcaption></figure>
+        <figure><img width="280" height="280" src="assets/qr2.svg" alt="Telegram QR" loading="lazy"><figcaption>Telegram</figcaption></figure>
+      </div>
+      <ul class="pills">
+        <li><a href="https://t.me/Hel_dsgn" target="_blank" rel="noopener"><span>@Hel_dsgn</span><i><svg><use href="#tg"/></svg></i></a></li>
+        <li><a href="tel:+37377866966"><span>+373 778 66 966</span><i><svg><use href="#wa"/></svg></i></a></li>
+        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener" id="linkedin"><span>Elena D | LinkedIn</span><i><svg><use href="#in"/></svg></i></a></li>
+        <li><a href="mailto:helartdesigner@gmail.com"><span>helartdesigner@gmail.com</span><i><svg><use href="#mail"/></svg></i></a></li>
+      </ul>
+    </div>
+  </div>
+  <footer class="foot wrap">
+    <span>© 2026 Elena D</span>
+    <span data-i18n="ft.made">Graphic Design Portfolio</span>
+    <a href="#top" data-i18n="ft.top">Наверх ↑</a>
+  </footer>
+</section>
+
+</main>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox__x" aria-label="Close">✕</button>
+  <div class="lightbox__box"><img alt="" id="lbImg"></div>
+</div>
+
+<script src="js/i18n.js?v=11"></script>
+<script src="js/main.js?v=12"></script>
+</body>
+</html>
